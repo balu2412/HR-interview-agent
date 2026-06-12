@@ -1,0 +1,7 @@
+```txt
+langchain
+langgraph
+langchain-google-genai
+google-generativeai
+uuid6
+```
